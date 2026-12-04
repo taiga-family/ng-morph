@@ -11,8 +11,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: taiga-family/actions/setup-variables@e2765617ca469cceb0726accd43dd5ef1f20d077 # v2.29.0
-      - uses: taiga-family/actions/setup-node@e2765617ca469cceb0726accd43dd5ef1f20d077 # v2.29.0
+      - uses: taiga-family/actions/setup-variables@8a79c18821bcba0ddda3f1662ee10ab51940840d # v2.30.0
+      - uses: taiga-family/actions/setup-node@8a79c18821bcba0ddda3f1662ee10ab51940840d # v2.30.0
         with:
           audit: true
 
@@ -31,7 +31,7 @@ jobs:
       - run: npm run build
       - run: npm run test
 
-      - uses: taiga-family/actions/auto-push@e2765617ca469cceb0726accd43dd5ef1f20d077 # v2.29.0
+      - uses: taiga-family/actions/auto-push@8a79c18821bcba0ddda3f1662ee10ab51940840d # v2.30.0
         with:
           token: ${{ secrets.TAIGA_FAMILY_BOT_PAT }}
 
